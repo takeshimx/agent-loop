@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "agent-loop"
+version = "0.0.1"
+description = "Framework-free agent runtime: a single-LLM tool-use loop, generalized from a production chat orchestrator."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "takeshimx" }]
+keywords = ["llm", "agent", "tool-use", "function-calling", "react", "openai", "gemini"]
+
+# Core stays dependency-free (standard library only). This is the library's design stance.
+dependencies = []
+
+[project.optional-dependencies]
+# Providers are opt-in: install only the one you need.
+openai = ["openai>=1.0"]
+gemini = ["google-genai>=0.3"]
+# Development and testing.
+dev = ["pytest>=8.0", "pytest-asyncio>=0.23"]
+
+[project.urls]
+Homepage = "https://github.com/takeshimx/agent-loop"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/agent_loop"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
