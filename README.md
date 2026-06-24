@@ -1,5 +1,9 @@
 # agent-loop
 
+[![tests](https://github.com/takeshimx/agent-loop/actions/workflows/tests.yml/badge.svg)](https://github.com/takeshimx/agent-loop/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
+
 > A framework-free agent runtime: a single LLM driving a tool-use loop, until it answers.
 
 `agent-loop` is a minimal, provider-agnostic agent runtime. No graph engine, no
