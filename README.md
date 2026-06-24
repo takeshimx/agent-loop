@@ -1,6 +1,6 @@
 # agent-loop
 
-[![tests](https://github.com/takeshimx/agent-loop/actions/workflows/tests.yml/badge.svg)](https://github.com/takeshimx/agent-loop/actions/workflows/tests.yml)
+[![tests](https://github.com/takeshimx/agent-loop/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/takeshimx/agent-loop/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
 
